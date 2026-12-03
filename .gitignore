@@ -1,0 +1,7 @@
+.env
+.env.*
+.secretos/
+*.wav
+*.txt
+*.md
+!README.md
